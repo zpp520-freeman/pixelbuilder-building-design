@@ -1,0 +1,4 @@
+interface:
+  display_name: "PixelBuilder Building Design"
+  short_description: "请准确描述尺寸、朝向、布局与材质，按提示词建造 Minecraft 场景并精渲"
+  default_prompt: "用 $pixelbuilder-building-design 按我指定的场地与主体尺寸、朝向、左右布局、材质和必做细节建造 Minecraft 场景，交付存档及精渲主图和近景。"

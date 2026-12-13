@@ -1,13 +1,23 @@
-# 건축 배치 설계와 외관 검토 · PixelBuilder
+# PixelBuilder Building Design
 
 [简体中文](README.zh-CN.md) · [English](README.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Minecraft 건축을 계획하면서 공간 배치, 이동 동선, 지지 구조의 연결, 재료, 윤곽과 세부 요소를 점검합니다. PixelBuilder 전용 배치 및 검증 함수는 다른 CLI에서 사용하려면 별도로 맞춰야 합니다.
+설명과 참고 이미지로 Minecraft Java 에디션 월드를 제작하는 Codex 스킬입니다. 블록 배치와 구조 및 동선 점검을 돕고 완성된 건축물에서 표지와 상세 이미지를 렌더링합니다.
 
-[ZIP 다운로드](building-codex-guidance-2026.12.03.zip?raw=true) · [SKILL.md](SKILL.md) · [NOTICE](NOTICE) · [PixelBuilder Workshop](https://pixelbuilder.cn/#/open-source/d2cff0d1-a58d-414f-99fb-95fc4eeebf0e)
+**프롬프트를 정확하게 작성하세요.** 정밀한 축척 계산이나 가상 모형 검토 없이 바로 건축을 시작합니다. 부지와 건물의 크기를 구분하고 바라보는 방향, 좌우 배치, 재료, 꼭 재현할 세부 요소와 자유롭게 설계해도 되는 부분을 알려 주세요.
 
-필요한 ZIP을 내려받고 폴더 구조를 유지한 채 압축을 풉니다. SKILL.md를 지원하는 도구에서 해당 폴더를 가져오거나 SKILL.md에 따라 환경을 준비하세요.
+[ZIP 다운로드](pixelbuilder-building-design-2026.12.13.zip?raw=true) · [SKILL.md](SKILL.md) · [NOTICE](NOTICE) · [PixelBuilder Workshop](https://pixelbuilder.cn/#/open-source/d2cff0d1-a58d-414f-99fb-95fc4eeebf0e)
+
+## 시작하기
+
+`~/.codex/skills/`에 폴더를 압축 해제하고 새 세션을 여세요. 이전 호출명 `$workshop-building-guidance` 대신 `$pixelbuilder-building-design`을 사용하세요.
+
+> `$pixelbuilder-building-design` Java 1.21.1 기본 블록으로 강변 역을 지어 주세요. 부지는 112×80블록, 역사는 64×23블록입니다. 남쪽 강변에서 북쪽을 바라볼 때 왼쪽에는 높이 42블록의 시계탑, 오른쪽에는 유리 차양을 배치하세요. 따뜻한 회색 돌벽에 구리 지붕을 얹고 대합실과 승강장을 연결하세요. 조경은 자유롭게 설계하세요. 플레이 가능한 월드와 16:9 주간 전경, 차양 근접 사진을 주세요.
+
+[프롬프트 양식](references/prompt.md) · [구조 점검](references/craft.md) · [렌더링](references/render.md)
+
+월드를 읽고 쓰고 내보낼 도구와 게임 텍스처가 필요합니다. 포함된 Blender 4.5 Cycles 스크립트는 준비된 장면을 기본적으로 긴 변 2560px로 렌더링합니다. 월드 저장 파일을 직접 가져오지 않습니다. 가이드는 중국어로 작성되어 있습니다.
 
 비상업적으로 사용하거나 원본 그대로 공유할 수 있습니다. 상업적 이용이나 수정에는 사전 서면 허가가 필요합니다. [LICENSE](LICENSE)를 참고하세요.
 
-v2026.12.03 · SHA-256 df5d11f560bce7d535fc956d859297c7fe597b5e0bc99d2a3a7fcb7f3559ea6a
+v2026.12.13 · SHA-256 `d1b15ddcfea01a58cfd3db90221c888810155cdd0b6342a4904d8445ac1a65bd`
